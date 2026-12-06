@@ -42,5 +42,8 @@
   },
   "overrides": {
     "websocket-driver": ">=0.8.3"
+  },
+  "engines": {
+    "node": "26.x"
   }
 }
